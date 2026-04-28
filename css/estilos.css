@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor-login {
+    width: 360px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h1, h2 {
+    color: #1f3a5f;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 16px;
+    padding: 10px 18px;
+    border: none;
+    background: #1f6feb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174ea6;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.08);
+}
+
+.operaciones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.salir {
+    background: #dc3545;
+}
+
+.mensaje-ok {
+    padding: 12px;
+    background: #d1e7dd;
+    color: #0f5132;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.mensaje-error {
+    padding: 12px;
+    background: #f8d7da;
+    color: #842029;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.oculto {
+    display: none;
+}
+
+.ayuda {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #1f3a5f;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
